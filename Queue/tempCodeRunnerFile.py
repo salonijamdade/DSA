@@ -3,7 +3,7 @@ class node:
         self.data=value
         self.next=None
 
-class lq:
+class LQueue:
     def __init__(self):
         self.front=self.rear=None
     def enqueue(self,new_node):
@@ -16,23 +16,3 @@ class lq:
         if self.front==None:
             print("queue is empty")
             return
-        temp=self.front
-        self.front=self.front.next
-        if self.front==None:
-            self.rear=None
-
-        temp=None
-
-    def display(self):
-        temp=self.front
-        while temp:
-            print(temp.data)
-            temp=temp.next
-
-q=lq()
-q.enqueue(node(1))
-q.enqueue(node(2))
-q.enqueue(node(3))
-q.enqueue(node(4))
-q.enqueue(node(5))
-q.display()

@@ -72,11 +72,11 @@ class BST:
             temp=temp.right
         print("maximum",temp.data)
 
-        def get_successor(self,temp):
-        temp=temp.right
-        while temp.left!=None:
-            temp=temp.left
-        return temp   
+    # def get_successor(self,temp):
+    #     temp=temp.right
+    #     while temp.left!=None:
+    #         temp=temp.left
+    #     return temp   
     
     def level_order(self,rt):
         if rt is None:
