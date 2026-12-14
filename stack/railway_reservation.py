@@ -63,6 +63,15 @@ class railway_reservation:
 
         print("Middle element is: ",slow.ticketid)
 
+    def sum(self):
+        temp=self.top
+        sum=0
+        while temp:
+            sum+=temp.ticketid
+            temp=temp.next
+        print(sum)
+        
+
 tr=railway_reservation()
 tr.push(node(101))
 tr.push(node(102))
@@ -75,3 +84,4 @@ tr.count()
 tr.reverse()
 tr.print()
 tr.middle()
+tr.sum()
