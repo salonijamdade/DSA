@@ -1,10 +1,11 @@
 def firstDuplicate(nums: list[int]) -> int:
-    count={}
+    count = {}
+
     for i in nums:
         if i in count:
             return i
         else:
-            count[i]=1
+            count[i] = 1
 
     return -1
 
